@@ -1,4 +1,4 @@
-# Inspeção automática de superfícies — poros em pastilhas magnéticas
+# Inspeção automática de superfícies — poros em superficies magnéticas
 
 Projeto da 3ª VA de Processamento de Imagens: encontrar defeitos do tipo **poro**
 (blowhole) em fotos de superfícies de pastilhas magnéticas, usando técnicas
@@ -106,7 +106,7 @@ codigo/
     etapa1.py … etapa7.py   as sete etapas do enunciado
 resultados/
   imagens/             figuras geradas (.png), nome = etapa + passo
-  tabelas/             tabelas geradas (.csv), abrem em qualquer planilha
+  tabelas/             tabelas geradas (.csv), 
 dataset/               a base, intocada
 requirements.txt       as bibliotecas e versões usadas
 ```
