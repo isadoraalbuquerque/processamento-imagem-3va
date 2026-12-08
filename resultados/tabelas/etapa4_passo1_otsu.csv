@@ -1,0 +1,7 @@
+foto,classe,corte_de_otsu,tom_medio,porcentagem_marcada,tom_do_poro,porcentagem_do_poro_marcada
+dataset/MT_Free/Imgs/exp1_num_10181.jpg,normal,86.0,73.7,92.73,,
+dataset/MT_Free/Imgs/exp2_num_10202.jpg,normal,111.0,91.4,93.9,,
+dataset/MT_Free/Imgs/exp3_num_10215.jpg,normal,130.0,109.2,92.1,,
+dataset/MT_Blowhole/Imgs/exp1_num_108719.jpg,poro,64.0,69.3,15.09,46.1,98.36
+dataset/MT_Blowhole/Imgs/exp2_num_108741.jpg,poro,73.0,84.5,10.97,58.1,94.24
+dataset/MT_Blowhole/Imgs/exp3_num_108757.jpg,poro,92.0,103.6,11.7,70.4,94.53

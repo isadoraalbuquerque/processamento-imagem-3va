@@ -1,0 +1,7 @@
+foto,classe,rugosidade_antes,rugosidade_depois,tom_do_poro_antes,tom_do_poro_depois
+dataset/MT_Free/Imgs/exp1_num_10181.jpg,normal,1.77,0.65,,
+dataset/MT_Free/Imgs/exp2_num_10202.jpg,normal,2.34,0.87,,
+dataset/MT_Free/Imgs/exp3_num_10215.jpg,normal,2.91,1.13,,
+dataset/MT_Blowhole/Imgs/exp1_num_108719.jpg,poro,2.63,0.75,43.8,46.1
+dataset/MT_Blowhole/Imgs/exp2_num_108741.jpg,poro,3.33,0.93,55.9,58.1
+dataset/MT_Blowhole/Imgs/exp3_num_108757.jpg,poro,4.15,1.14,67.2,70.4

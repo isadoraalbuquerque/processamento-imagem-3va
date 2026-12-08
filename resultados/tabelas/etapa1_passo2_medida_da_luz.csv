@@ -1,0 +1,7 @@
+foto,classe,sigma,antes_esquerda,antes_direita,antes_cima,antes_baixo,depois_esquerda,depois_direita,depois_cima,depois_baixo
+dataset/MT_Free/Imgs/exp1_num_10181.jpg,normal,36.1,68.4,80.7,63.8,85.2,73.8,73.6,73.0,74.4
+dataset/MT_Free/Imgs/exp2_num_10202.jpg,normal,37.4,84.7,100.4,79.7,105.3,91.6,91.2,90.5,92.3
+dataset/MT_Free/Imgs/exp3_num_10215.jpg,normal,37.8,99.6,121.8,95.9,125.5,109.3,109.1,108.1,110.3
+dataset/MT_Blowhole/Imgs/exp1_num_108719.jpg,poro,24.8,75.5,64.7,66.5,73.7,69.8,68.8,69.4,69.2
+dataset/MT_Blowhole/Imgs/exp2_num_108741.jpg,poro,26.5,93.1,78.9,81.5,90.4,85.4,83.7,84.7,84.4
+dataset/MT_Blowhole/Imgs/exp3_num_108757.jpg,poro,25.9,113.5,96.9,99.5,110.8,104.6,102.7,103.8,103.4

@@ -1,0 +1,7 @@
+foto,classe,forca_media,forca_90,forca_99,forca_maxima,densidade_com_corte_7,densidade_com_corte_3,densidade_com_corte_5,densidade_com_corte_10,densidade_com_corte_15
+dataset/MT_Free/Imgs/exp1_num_10181.jpg,normal,1.44,2.73,8.17,22.4,1.36,8.05,2.55,0.66,0.17
+dataset/MT_Free/Imgs/exp2_num_10202.jpg,normal,1.97,3.8,12.76,30.27,3.31,15.62,5.81,1.81,0.59
+dataset/MT_Free/Imgs/exp3_num_10215.jpg,normal,2.38,4.6,15.4,34.37,4.57,21.9,8.51,2.59,1.07
+dataset/MT_Blowhole/Imgs/exp1_num_108719.jpg,poro,1.5,2.78,5.93,19.07,0.54,8.0,1.7,0.11,0.01
+dataset/MT_Blowhole/Imgs/exp2_num_108741.jpg,poro,1.9,3.59,7.43,23.93,1.26,15.84,3.63,0.3,0.04
+dataset/MT_Blowhole/Imgs/exp3_num_108757.jpg,poro,2.32,4.36,9.23,29.24,2.51,24.36,6.85,0.74,0.13

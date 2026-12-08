@@ -1,0 +1,7 @@
+foto,classe,da_foto_marcada_antes,regioes_antes,area_da_maior_regiao_antes,poro_marcado_antes,area_da_regiao_do_poro_antes,da_regiao_do_poro_que_e_poro_antes,da_foto_marcada_depois,regioes_depois,area_da_maior_regiao_depois,poro_marcado_depois,area_da_regiao_do_poro_depois,da_regiao_do_poro_que_e_poro_depois,regioes_com_lado_5,poro_marcado_com_lado_5,area_da_regiao_do_poro_com_lado_5
+dataset/MT_Free/Imgs/exp1_num_10181.jpg,normal,2.59,72,3038,,,,2.25,24,2762,,,,10,,
+dataset/MT_Free/Imgs/exp2_num_10202.jpg,normal,4.16,163,3954,,,,3.49,47,3639,,,,13,,
+dataset/MT_Free/Imgs/exp3_num_10215.jpg,normal,5.45,253,4406,,,,4.49,69,4298,,,,18,,
+dataset/MT_Blowhole/Imgs/exp1_num_108719.jpg,poro,0.64,52,153,95.9,153,76.5,0.34,4,152,95.9,152,77.0,2,91.8,138
+dataset/MT_Blowhole/Imgs/exp2_num_108741.jpg,poro,1.36,110,220,94.24,164,79.9,0.7,21,164,94.24,164,79.9,3,92.09,153
+dataset/MT_Blowhole/Imgs/exp3_num_108757.jpg,poro,2.61,207,269,95.31,169,72.2,1.28,41,169,95.31,169,72.2,5,91.41,161

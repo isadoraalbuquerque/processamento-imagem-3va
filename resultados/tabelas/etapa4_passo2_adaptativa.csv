@@ -1,0 +1,7 @@
+foto,classe,marcado_com_diferenca_10,marcado_com_diferenca_6,marcado_com_diferenca_8,marcado_com_diferenca_12,marcado_com_diferenca_15,poro_marcado_com_diferenca_10,poro_marcado_com_diferenca_6,poro_marcado_com_diferenca_8,poro_marcado_com_diferenca_12,poro_marcado_com_diferenca_15
+dataset/MT_Free/Imgs/exp1_num_10181.jpg,normal,2.59,6.52,3.8,1.89,1.39,,,,,
+dataset/MT_Free/Imgs/exp2_num_10202.jpg,normal,4.16,9.71,5.99,3.16,2.27,,,,,
+dataset/MT_Free/Imgs/exp3_num_10215.jpg,normal,5.45,12.23,7.87,4.12,3.02,,,,,
+dataset/MT_Blowhole/Imgs/exp1_num_108719.jpg,poro,0.64,3.75,1.46,0.35,0.21,95.9,98.36,97.54,94.26,87.7
+dataset/MT_Blowhole/Imgs/exp2_num_108741.jpg,poro,1.36,6.43,2.81,0.7,0.34,94.24,99.28,96.4,92.81,87.05
+dataset/MT_Blowhole/Imgs/exp3_num_108757.jpg,poro,2.61,9.85,4.99,1.44,0.66,95.31,97.66,96.88,94.53,92.97
